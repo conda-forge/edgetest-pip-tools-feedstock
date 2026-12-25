@@ -1,5 +1,5 @@
 {% set name = "edgetest-pip-tools" %}
-{% set version = "2026.11.0" %}
+{% set version = "2026.12.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 5e85941b9aa8a31608ee01760d48f204caf379a4c73bc50b8a19f7507312e76a
+  sha256: 71ba08f56eb21ac01f626e4e6507cae1d92239618feb2937d11a2c177126ed98
 
 build:
   noarch: python
